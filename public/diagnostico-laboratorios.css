@@ -1,0 +1,115 @@
+/* Ajuste del titulo: el modulo tiene seccion propia para impedir que
+   lo recorte el overflow:hidden del contenedor parallax de estadisticas. */
+.vt-lab-section {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  padding: clamp(76px, 8vw, 110px) clamp(16px, 3vw, 40px) clamp(64px, 7vw, 96px);
+  background: linear-gradient(180deg, rgba(12, 20, 31, .96), rgba(13, 24, 35, .98)),
+              url('images/parallax-bg-03.jpg') center / cover no-repeat;
+  overflow: visible;
+}
+.vt-lab-shell {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* VitalTech - diagnóstico Python integrado. */
+/* Todas las reglas están limitadas a .vt-lab para proteger las demás secciones. */
+.vt-lab {
+  --vtm-panel: rgba(21,35,48,.95);
+  --vtm-border: rgba(135,177,197,.35);
+  --vtm-text: #ecf5f8;
+  --vtm-muted: #bad0dd;
+  --vtm-aqua: #58c5cf;
+  --vtm-purple: #c2a7e8;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  color: var(--vtm-text);
+  text-align: left;
+  scroll-margin-top: 105px;
+  font: 400 16px/1.6 'Source Sans 3',sans-serif;
+  max-width: 100%;
+  min-width: 0;
+}
+.vt-lab *, .vt-lab *::before, .vt-lab *::after { box-sizing: border-box; }
+.vt-lab [hidden] { display: none !important; }
+.vt-lab .vt-lab-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:25px;
+  margin:0 0 26px;
+  padding:clamp(22px, 3vw, 36px);
+  background:rgba(21,35,48,.94);
+  border:1px solid rgba(135,177,197,.35);
+  border-radius:13px;
+  overflow:visible;
+}
+.vt-lab .vt-lab-heading > div { min-width:0; }
+.vt-lab h2 { padding:0; text-wrap:balance; overflow:visible; }
+.vt-lab .eyebrow { color:var(--vtm-aqua); font-size:12px; letter-spacing:.15em; font-weight:700; margin:0 0 4px; }
+.vt-lab h2, .vt-lab h3 { font-family: 'Oswald',sans-serif; font-weight:500; color:#fff; line-height:1.3; letter-spacing:.2px; }
+.vt-lab h2 { font-size:clamp(26px,3.1vw,38px); margin:0 0 9px; }
+.vt-lab h3 { font-size:clamp(19px,2vw,23px); margin:0 0 12px; }
+.vt-lab p { margin: 0; }
+.vt-lab .intro, .vt-lab .panel > p, .vt-lab .foot { color:var(--vtm-muted); }
+.vt-lab .intro { max-width:780px; font-size:16px; }
+.vt-lab .tag { white-space:nowrap; border:1px solid var(--vtm-purple); border-radius:30px; padding:7px 13px; font-size:11px; color:var(--vtm-purple); letter-spacing:.06em; margin-top:10px; }
+.vt-lab .panel { background:var(--vtm-panel); border:1px solid var(--vtm-border); border-radius:13px; padding:clamp(18px,2.4vw,28px); box-shadow:0 12px 28px rgba(0,0,0,.16); min-width:0; }
+.vt-lab .panel > p { font-size:15px; line-height:1.6; }
+.vt-lab .form-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; margin:21px 0; }
+.vt-lab .form-grid label { display:flex; flex-direction:column; gap:8px; font-weight:600; font-size:15px; color:#eef7fa; min-width:0; }
+.vt-lab .form-grid input { width:100%; min-width:0; padding:11px 12px; border:1px solid #527082; border-radius:8px; background:#101e2a; color:#eef8fc; font:inherit; color-scheme:dark; }
+.vt-lab .form-grid input[type=file] { font-size:13px; padding:10px; }
+.vt-lab .form-grid input[type=file]::file-selector-button { background:#d8e8f0; color:#17242e; border:0; border-radius:4px; margin-right:9px; padding:5px 8px; cursor:pointer; }
+.vt-lab .form-grid input:focus-visible { outline:2px solid var(--vtm-aqua); outline-offset:2px; }
+.vt-lab .actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+.vt-lab button { padding:11px 17px; font:700 15px 'Source Sans 3',sans-serif; cursor:pointer; border:1px solid var(--vtm-aqua); border-radius:7px; background:var(--vtm-aqua); color:#092330; transition: filter .15s ease; }
+.vt-lab button:hover:not(:disabled) { filter:brightness(1.09); }
+.vt-lab button:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+.vt-lab button:disabled { opacity:.55; cursor:wait; }
+.vt-lab button.outline { background:#263b4d; border-color:#7398ac; color:#fff; }
+.vt-lab button.quiet { background:transparent; border-color:#7398ac; color:#e1edf3; }
+.vt-lab .message { font-size:14px; margin-top:17px; color:#d3e5ed; min-height:22px; }
+.vt-lab .message.error { color:#ffa9a9; }
+.vt-lab .metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; margin:20px 0; }
+.vt-lab .metric { background:rgba(38,63,79,.94); border:1px solid var(--vtm-border); border-radius:12px; padding:20px 17px; min-width:0; }
+.vt-lab .metric small { color:var(--vtm-muted); display:block; font-size:13px; }
+.vt-lab .metric strong { display:block; color:#dffbff; font-size:clamp(22px,2.5vw,32px); line-height:1.3; margin-top:6px; }
+.vt-lab .conclusion { margin-top:0; }
+.vt-lab .conclusion .disclaimer { color:#efd0a7; margin-top:10px; font-size:13px; }
+.vt-lab .charts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px; margin-top:18px; }
+.vt-lab .charts .wide { grid-column:1 / -1; }
+.vt-lab .chartbox { position:relative; height:300px; min-width:0; }
+.vt-lab .chartbox canvas { width:100% !important; height:100% !important; display:block; }
+.vt-lab .foot { margin-top:17px; font-size:13px; line-height:1.6; }
+@media(max-width:960px) {
+  .vt-lab .form-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .vt-lab .form-grid label:last-child { grid-column:1 / -1; }
+}
+@media(max-width:720px) {
+  .vt-lab .vt-lab-heading { display:block; }
+  .vt-lab .tag { display:inline-block; margin-top:14px; }
+  .vt-lab .form-grid { grid-template-columns:1fr; }
+  .vt-lab .form-grid label:last-child { grid-column:auto; }
+  .vt-lab .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .vt-lab .charts { grid-template-columns:1fr; }
+  .vt-lab .charts .wide { grid-column:auto; }
+  .vt-lab .chartbox { height:260px; }
+}
+@media(max-width:430px) {
+  .vt-lab .metrics { grid-template-columns:1fr; }
+  .vt-lab .actions button { width:100%; }
+  .vt-lab .panel { padding:17px; }
+}
+
+/* Laboratorio Python, con la misma estética VitalTech. */
+.vt-lab-section { padding-top: clamp(24px,4vw,52px); padding-bottom: clamp(36px,5vw,72px); }
+.vt-engine-python { border-top: 1px solid rgba(135,177,197,.23); }
+.vt-engine-python .vt-lab { --vtm-aqua: #58c5cf; }
+.vt-lab [id$="-results"] { scroll-margin-top: 100px; }
+
+.vt-version { font-size: 12px; color: #aab9c3; text-align: center; margin: 6px 0 0; }
